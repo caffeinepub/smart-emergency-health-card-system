@@ -1,0 +1,23 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining all routes (home, login, registration, dashboard, features, admin) and wrapping the app with ThemeProvider and Toaster for notifications.",
+  "frontend/src/components/Navigation.tsx": "Top navigation bar component with logo, menu items, authentication controls, and mobile-responsive menu that adapts based on user authentication and admin status.",
+  "frontend/src/components/StickyFooterBanner.tsx": "Sticky footer banner displaying emergency help message with phone icon, plus attribution footer with dynamic year and caffeine.ai link with UTM tracking.",
+  "frontend/src/components/EmergencyButton.tsx": "Red emergency button component that sends alerts with simulated location to hospitals and emergency contacts, displaying success/error toasts.",
+  "frontend/src/components/WhatWeDoSection.tsx": "Landing page section displaying three feature cards (Instant Medical Access, Emergency Alert System, Secure Digital Health Card) with icons and animations.",
+  "frontend/src/components/WhyUseSection.tsx": "Landing page section with two-column layout showing six benefits with checkmark icons on the left and doctors helping illustration on the right.",
+  "frontend/src/components/WhyChooseUsSection.tsx": "Landing page section displaying four colorful circular icons with labels (Fast Emergency Response, Accurate Medical Data, Safe Collection, Helps Save Lives) in a horizontal grid.",
+  "frontend/src/components/AccessDeniedScreen.tsx": "Access denied screen component displayed when non-admin users attempt to access admin-only pages, with navigation back to home.",
+  "frontend/src/pages/Home.tsx": "Landing page with hero section featuring heading, subheading, description, doctor illustration, CTA buttons, and all marketing sections (What We Do, Why Use, Why Choose Us).",
+  "frontend/src/pages/Login.tsx": "Login page with Internet Identity authentication, emergency button in top right, and two cards for patient login and new patient registration.",
+  "frontend/src/pages/PatientRegistration.tsx": "Patient registration form with validation for all required fields (name, mobile, email, profession, insurance, blood group, medical conditions, allergies, address, emergency contacts, neighbours) and backend submission.",
+  "frontend/src/pages/RegistrationSuccess.tsx": "Success page displayed after registration showing confirmation message and generated health card ID with navigation to dashboard.",
+  "frontend/src/pages/Dashboard.tsx": "Main dashboard with four horizontal feature boxes (Hospital Tracker, Health Tips, Reminders, Your Health Card), emergency button, and profile setup dialog for first-time users.",
+  "frontend/src/pages/HospitalTracker.tsx": "Hospital tracker page displaying list of hospitals sorted by distance with phone numbers and availability status fetched from backend.",
+  "frontend/src/pages/HealthTips.tsx": "Health tips page displaying daily wellness advice and preventive care recommendations in card format with lightbulb icons.",
+  "frontend/src/pages/Reminders.tsx": "Reminders page with form to create new reminders and list of existing reminders sorted by time, with date/time display.",
+  "frontend/src/pages/YourHealthCard.tsx": "Health card page displaying complete patient information in a professional card format including personal info, contact details, medical information, address, and emergency contacts.",
+  "frontend/src/pages/AdminDashboard.tsx": "Admin dashboard with access control, displaying statistics cards, registered patients table, and emergency alert logs table with real-time data.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including user profiles, patient registration, hospitals, health tips, reminders, health cards, emergency alerts, and admin functions.",
+  "frontend/src/index.css": "Global styles with OKLCH color system for light/dark modes, medical blue and teal color palette, Inter font family, and utility classes for medical theme colors.",
+  "frontend/tailwind.config.js": "Tailwind configuration with medical blue and teal colors, Inter font family, custom border radius, soft shadows, and extended theme for medical-tech styling."
+}

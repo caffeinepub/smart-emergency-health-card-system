@@ -1,0 +1,474 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Smart Emergency Health Card System Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create landing page hero section with heading, subheading, description, and doctor illustration",
+      "acceptanceCriteria": [
+        "Hero section displays heading and subheading with correct text",
+        "Doctor illustration appears on the right side",
+        "Layout is responsive and maintains left-right split"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "create",
+          "description": "Create Home page component with hero section containing left-aligned heading 'Smart Emergency Health Card System', subheading 'Your health is one click away from help.', description text about instant medical access, and right-aligned doctor illustration using generated image frontend/public/assets/generated/doctor-hero.dim_800x600.png"
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create top navigation bar with logo and menu items",
+      "acceptanceCriteria": [
+        "Navigation bar spans full width at top of page",
+        "All menu items are visible and clickable",
+        "Logo appears on the left side"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create Navigation component with logo on left and menu items: Popins, Docs, Login, Patient, Plans, and a CTA button spanning full width"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire Navigation component into App layout to display at top of all pages"
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create 'What We Do' section with three feature cards",
+      "acceptanceCriteria": [
+        "Three cards are displayed horizontally",
+        "Each card has a circular icon and descriptive text",
+        "Cards have rounded corners and soft shadows"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhatWeDoSection.tsx",
+          "operation": "create",
+          "description": "Create WhatWeDoSection component with three rounded white cards containing circular icons (using frontend/public/assets/generated/icon-medical-access.dim_128x128.png, frontend/public/assets/generated/icon-emergency-alert.dim_128x128.png, frontend/public/assets/generated/icon-health-card.dim_128x128.png) and text for: Instant Medical Access, Emergency Alert System, and Secure Digital Health Card"
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and add WhatWeDoSection component below the hero section"
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create 'Why Use' section with bullet list and illustration",
+      "acceptanceCriteria": [
+        "Section displays in two-column layout",
+        "All six bullet points are visible with icons",
+        "Illustration appears on right side"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhyUseSection.tsx",
+          "operation": "create",
+          "description": "Create WhyUseSection component with two-column layout: left side showing bullet list with icons for Quick access to medical history, Saves time in emergencies, Hospital & ambulance friendly, Secure and private, No paperwork, Works anytime anywhere; right side showing illustration using frontend/public/assets/generated/doctors-helping.dim_600x400.png"
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and add WhyUseSection component after WhatWeDoSection"
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create 'Why Choose Us' section with four colorful icons",
+      "acceptanceCriteria": [
+        "Four icons are displayed horizontally",
+        "Each icon has a descriptive label below it",
+        "Icons use colorful circular design"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhyChooseUsSection.tsx",
+          "operation": "create",
+          "description": "Create WhyChooseUsSection component with a row of four colorful circular icons (using frontend/public/assets/generated/icon-fast-response.dim_128x128.png, frontend/public/assets/generated/icon-accurate-data.dim_128x128.png, frontend/public/assets/generated/icon-safe-collection.dim_128x128.png, frontend/public/assets/generated/icon-save-lives.dim_128x128.png) with labels: Fast Emergency Response, Accurate Medical Data, Safe Collection, and Helps Save Lives"
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and add WhyChooseUsSection component after WhyUseSection"
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create sticky footer banner with emergency help text and phone icon",
+      "acceptanceCriteria": [
+        "Banner remains visible when scrolling (sticky)",
+        "Banner has blue background with rounded corners",
+        "Phone icon appears on the right side"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/StickyFooterBanner.tsx",
+          "operation": "create",
+          "description": "Create StickyFooterBanner component with blue rounded background displaying 'Need Emergency Help? We are here for you!' and phone icon using frontend/public/assets/generated/icon-phone.dim_64x64.png on the right, with sticky positioning"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire StickyFooterBanner component into App layout to display at bottom of all pages with sticky positioning"
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Implement medical-tech interface styling with medical blue and teal color palette",
+      "acceptanceCriteria": [
+        "All UI components use medical blue and teal colors",
+        "Cards and buttons have rounded corners and soft shadows",
+        "Typography uses sans-serif font similar to Poppins or Inter"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global CSS with medical blue and teal color palette, Poppins/Inter-style sans-serif fonts, and default styling for rounded corners, soft shadows, and high spacing"
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind theme with medical blue and teal color palette, rounded corner utilities, and shadow utilities for consistent medical-tech styling throughout the application"
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Add animations and interactive interfaces to home page",
+      "acceptanceCriteria": [
+        "Home page elements have smooth transition animations",
+        "Interactive elements provide visual feedback on hover/click",
+        "Animations enhance rather than distract from usability"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Add smooth transition animations to hero section, cards, and interactive elements with hover effects using Tailwind transition utilities and CSS animations"
+        },
+        {
+          "path": "frontend/src/components/WhatWeDoSection.tsx",
+          "operation": "modify",
+          "description": "Add hover animations and interactive feedback to feature cards"
+        },
+        {
+          "path": "frontend/src/components/WhyChooseUsSection.tsx",
+          "operation": "modify",
+          "description": "Add hover animations and interactive feedback to icon elements"
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Create login page with emergency button and doctor login button",
+      "acceptanceCriteria": [
+        "Login page is accessible from navigation",
+        "Red emergency button is visible at top right",
+        "Doctor login button appears below emergency button"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Login.tsx",
+          "operation": "create",
+          "description": "Create Login page with Internet Identity authentication using the authorization component. Position red emergency button at top right corner and doctor login button below it. Use the authorization component to support authentication as required for accessing patient data."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Login page and wire Navigation to navigate to /login"
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Create patient registration form with all required fields",
+      "acceptanceCriteria": [
+        "Form opens when registration is clicked from login page",
+        "Mobile and neighbour phone fields enforce 10-digit limit",
+        "Email field validates for @gmail.com presence",
+        "Blood group dropdown displays all 8 blood type options",
+        "Form includes all specified fields in correct order"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/PatientRegistration.tsx",
+          "operation": "create",
+          "description": "Create PatientRegistration page with form fields for: name, mobile number (10 digits max), email (must contain @gmail.com), profession, medical insurance (yes/no dropdown), blood group (dropdown with A+, A-, B+, B-, AB+, AB-, O+, O-), medical condition and allergies (if any), address, emergency contact name, neighbour 1 name, neighbour 1 phone (10 digits max), neighbour 2 name, neighbour 2 phone (10 digits max), and submit button. Call backend registerPatient function on submission."
+        },
+        {
+          "path": "frontend/src/hooks/useRegisterPatient.ts",
+          "operation": "create",
+          "description": "Create React Query mutation hook for registerPatient backend function that submits patient registration data and returns the generated health card ID"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for PatientRegistration page at /register and wire Login page to navigate to registration"
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Implement form validation for registration form",
+      "acceptanceCriteria": [
+        "Form prevents submission if mobile is not 10 digits",
+        "Form prevents submission if email doesn't contain @gmail.com",
+        "Form prevents submission if neighbour phones are not 10 digits",
+        "Validation errors are clearly displayed to user"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/PatientRegistration.tsx",
+          "operation": "modify",
+          "description": "Add client-side validation to enforce: mobile number exactly 10 digits, email must contain @gmail.com, neighbour phone numbers exactly 10 digits. Display clear error messages for validation failures."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Display success message with unique health card ID after registration",
+      "acceptanceCriteria": [
+        "Each registration generates a unique health card ID",
+        "Success message displays immediately after submission",
+        "Health card ID is shown to the user and stored with their data"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/RegistrationSuccess.tsx",
+          "operation": "create",
+          "description": "Create RegistrationSuccess page that displays 'Your health card submitted successfully' message along with the generated health card ID received from backend registerPatient response"
+        },
+        {
+          "path": "frontend/src/pages/PatientRegistration.tsx",
+          "operation": "modify",
+          "description": "Navigate to RegistrationSuccess page after successful submission, passing the health card ID from backend response"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for RegistrationSuccess page at /registration-success"
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Create dashboard with four horizontal feature boxes",
+      "acceptanceCriteria": [
+        "Four boxes are displayed horizontally on dashboard",
+        "Each box shows its title and description",
+        "Boxes are clickable and navigate to respective features"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Dashboard.tsx",
+          "operation": "create",
+          "description": "Create Dashboard page with four horizontal boxes: Hospital Tracker (with description 'Find nearest hospitals, emergency rooms, and medical facilities in real time'), Health Tips (with description 'Daily health tips, wellness advice, and preventive care recommendations'), Reminder (for setting and editing reminders), and Your Health Card (to view registration details and health card). Each box navigates to its respective feature page."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Dashboard page at /dashboard and wire Navigation to navigate to dashboard after login"
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Implement Hospital Tracker feature displaying nearest hospitals",
+      "acceptanceCriteria": [
+        "Clicking Hospital Tracker box shows list of hospitals",
+        "Each hospital entry displays distance, phone, and availability status",
+        "Hospitals are sorted by proximity"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HospitalTracker.tsx",
+          "operation": "create",
+          "description": "Create HospitalTracker page that displays list of hospitals sorted by distance, showing distance in km, phone number, and availability status for each hospital. Fetch data using backend getHospitals function."
+        },
+        {
+          "path": "frontend/src/hooks/useGetHospitals.ts",
+          "operation": "create",
+          "description": "Create React Query hook for getHospitals backend function that fetches hospital list with distance, phone, and availability"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for HospitalTracker page at /hospital-tracker and wire Dashboard to navigate to it when Hospital Tracker box is clicked"
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Implement Health Tips feature providing daily health tips",
+      "acceptanceCriteria": [
+        "Clicking Health Tips box displays health content",
+        "Tips are categorized by wellness and preventive care",
+        "Content is displayed in an easy-to-read format"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HealthTips.tsx",
+          "operation": "create",
+          "description": "Create HealthTips page that displays daily health tips, wellness advice, and preventive care recommendations in an easy-to-read card format. Fetch tips using backend getHealthTips function."
+        },
+        {
+          "path": "frontend/src/hooks/useGetHealthTips.ts",
+          "operation": "create",
+          "description": "Create React Query hook for getHealthTips backend function that fetches health tips list"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for HealthTips page at /health-tips and wire Dashboard to navigate to it when Health Tips box is clicked"
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Implement Reminder feature for creating and editing reminders",
+      "acceptanceCriteria": [
+        "Users can create new reminders with title and time",
+        "Users can view list of existing reminders",
+        "Users can edit or delete existing reminders",
+        "Reminders are persisted in the backend"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Reminders.tsx",
+          "operation": "create",
+          "description": "Create Reminders page that displays list of user reminders and provides form to create new reminders with text and time fields. Allow editing existing reminders. Use backend getReminders to fetch and setReminder to create/update reminders."
+        },
+        {
+          "path": "frontend/src/hooks/useGetReminders.ts",
+          "operation": "create",
+          "description": "Create React Query hook for getReminders backend function that fetches user's reminder list"
+        },
+        {
+          "path": "frontend/src/hooks/useSetReminder.ts",
+          "operation": "create",
+          "description": "Create React Query mutation hook for setReminder backend function that creates or updates a reminder"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Reminders page at /reminders and wire Dashboard to navigate to it when Reminder box is clicked"
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Implement Your Health Card feature displaying registration details",
+      "acceptanceCriteria": [
+        "Clicking Your Health Card box shows patient registration data",
+        "All fields from registration form are displayed",
+        "Health card ID is prominently shown",
+        "Display is formatted as a professional health card"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/YourHealthCard.tsx",
+          "operation": "create",
+          "description": "Create YourHealthCard page that displays patient's health card with all registration details (name, mobile, email, profession, medical insurance, blood group, medical conditions/allergies, address, emergency contact, neighbours) and health card ID prominently displayed. Fetch data using backend getHealthCard function for authenticated user."
+        },
+        {
+          "path": "frontend/src/hooks/useGetHealthCard.ts",
+          "operation": "create",
+          "description": "Create React Query hook for getHealthCard backend function that fetches authenticated user's patient data and health card ID"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for YourHealthCard page at /health-card and wire Dashboard to navigate to it when Your Health Card box is clicked"
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Implement emergency button that sends alerts with location",
+      "acceptanceCriteria": [
+        "Emergency button is red and positioned at top right corner",
+        "Clicking button captures user's current location",
+        "Alert message with location is sent to hospital and neighbour 1 and neighbour 2",
+        "User receives confirmation that alert was sent"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/EmergencyButton.tsx",
+          "operation": "create",
+          "description": "Create EmergencyButton component with red styling positioned at top right corner. On click, capture simulated location data and call backend sendEmergencyAlerts function with location string. Display confirmation message after successful alert."
+        },
+        {
+          "path": "frontend/src/hooks/useSendEmergencyAlert.ts",
+          "operation": "create",
+          "description": "Create React Query mutation hook for sendEmergencyAlerts backend function that sends alert with location to hospitals and neighbour contacts"
+        },
+        {
+          "path": "frontend/src/pages/Login.tsx",
+          "operation": "modify",
+          "description": "Import and position EmergencyButton component at top right corner of Login page"
+        },
+        {
+          "path": "frontend/src/pages/Dashboard.tsx",
+          "operation": "modify",
+          "description": "Import and position EmergencyButton component at top right corner of Dashboard page"
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Create admin dashboard with real-time activities and patient data management",
+      "acceptanceCriteria": [
+        "Admin page is accessible with proper authentication",
+        "Dashboard shows real-time activity feed from patient interactions",
+        "Admin can view all registered patient data",
+        "Admin has access control capabilities to manage system permissions",
+        "Data updates in real-time without requiring page refresh"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AdminDashboard.tsx",
+          "operation": "create",
+          "description": "Create AdminDashboard page that displays real-time activity feed from patient interactions, shows all registered patient data using backend getAllPatients and getAllEmergencyAlertLogs, and provides access control management using backend assignCallerUserRole. Use the authorization component to ensure only admins can access this page with proper authentication guard. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/hooks/useGetAllPatients.ts",
+          "operation": "create",
+          "description": "Create React Query hook for getAllPatients backend function that fetches all patient records for admin view"
+        },
+        {
+          "path": "frontend/src/hooks/useGetEmergencyAlertLogs.ts",
+          "operation": "create",
+          "description": "Create React Query hook for getAllEmergencyAlertLogs backend function that fetches emergency alert activity logs for admin dashboard"
+        },
+        {
+          "path": "frontend/src/hooks/useAssignUserRole.ts",
+          "operation": "create",
+          "description": "Create React Query mutation hook for assignCallerUserRole backend function that allows admin to assign user roles"
+        },
+        {
+          "path": "frontend/src/components/AccessDeniedScreen.tsx",
+          "operation": "create",
+          "description": "Create AccessDeniedScreen component to display when non-admin users attempt to access admin-only pages. Use the authorization component patterns for proper access denial messaging."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add protected route for AdminDashboard page at /admin that checks admin status using backend isCallerAdmin before rendering. Show AccessDeniedScreen for unauthorized access. Wire Navigation to include admin link for authenticated admin users."
+        }
+      ]
+    }
+  ]
+}

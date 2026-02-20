@@ -1,0 +1,387 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-landing-page-hero-section-with-left-aligned-heading-smart-emergency-health-card-system-subheading-your-health-is-one-click-away-from-help-description-text-about-instant-medical-access-and-right-aligned-2d-vector-illustration-of-a-smiling-female-doctor-with-purple-hair-lab-coat-and-stethoscope-with-floating-medical-icons",
+      "featureTitle": "Create a landing page hero section with left-aligned heading 'Smart Emergency Health Card System', subheading 'Your health is one click away from help.', description text about instant medical access, and right-aligned 2D vector illustration of a smiling female doctor with purple hair, lab coat, and stethoscope with floating medical icons",
+      "files": [
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-top-navigation-bar-with-logo-on-left-and-menu-items-popins-docs-login-patient-plans-and-a-cta-button",
+      "featureTitle": "Create top navigation bar with logo on left and menu items: Popins, Docs, Login, Patient, Plans, and a CTA button",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Navigation.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-what-we-do-section-with-three-rounded-white-cards-containing-circular-icons-and-text-for-instant-medical-access-emergency-alert-system-and-secure-digital-health-card",
+      "featureTitle": "Create 'What We Do' section with three rounded white cards containing circular icons and text for: Instant Medical Access, Emergency Alert System, and Secure Digital Health Card",
+      "files": [
+        "frontend/src/components/WhatWeDoSection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-why-use-smart-emergency-health-card-system-section-with-two-column-layout-left-side-showing-bullet-list-with-icons-quick-access-to-medical-history-saves-time-in-emergencies-hospital-ambulance-friendly-secure-and-private-no-paperwork-works-anytime-anywhere-right-side-showing-illustration-of-doctors-helping-a-patient-using-a-tablet",
+      "featureTitle": "Create 'Why Use Smart Emergency Health Card System' section with two-column layout: left side showing bullet list with icons (Quick access to medical history, Saves time in emergencies, Hospital & ambulance friendly, Secure and private, No paperwork, Works anytime anywhere), right side showing illustration of doctors helping a patient using a tablet",
+      "files": [
+        "frontend/src/components/WhyUseSection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-why-choose-us-section-with-a-row-of-colorful-circular-icons-with-labels-fast-emergency-response-accurate-medical-data-safe-collection-and-helps-save-lives",
+      "featureTitle": "Create 'Why Choose Us' section with a row of colorful circular icons with labels: Fast Emergency Response, Accurate Medical Data, Safe Collection, and Helps Save Lives",
+      "files": [
+        "frontend/src/components/WhyChooseUsSection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-sticky-footer-banner-with-blue-rounded-background-displaying-text-need-emergency-help-we-are-here-for-you-and-a-phone-icon-on-the-right",
+      "featureTitle": "Create sticky footer banner with blue rounded background displaying text 'Need Emergency Help? We are here for you!' and a phone icon on the right",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/StickyFooterBanner.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-clean-minimalist-medical-tech-interface-styling-with-white-background-soft-rounded-cards-light-shadows-medical-blue-and-teal-color-palette-poppins-inter-style-sans-serif-fonts-high-spacing-and-rounded-corners-throughout-the-application",
+      "featureTitle": "Implement clean minimalist medical-tech interface styling with white background, soft rounded cards, light shadows, medical blue and teal color palette, Poppins/Inter style sans-serif fonts, high spacing, and rounded corners throughout the application",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-animations-and-interactive-interfaces-to-the-home-page-to-enhance-user-engagement",
+      "featureTitle": "Add animations and interactive interfaces to the home page to enhance user engagement",
+      "files": [
+        "frontend/src/components/WhatWeDoSection.tsx",
+        "frontend/src/components/WhyChooseUsSection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-login-page-with-a-red-emergency-button-positioned-at-the-top-right-corner-and-a-doctor-login-button-positioned-below-the-emergency-button",
+      "featureTitle": "Create a login page with a red emergency button positioned at the top right corner, and a doctor login button positioned below the emergency button",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Login.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-patient-registration-form-accessible-from-the-login-page-that-includes-fields-for-name-mobile-number-10-digits-max-email-must-contain-gmail-com-profession-medical-insurance-yes-no-dropdown-blood-group-dropdown-with-options-a-a-b-b-ab-ab-o-o-medical-condition-and-allergies-if-any-address-emergency-contact-name-neighbour-1-name-neighbour-1-phone-10-digits-max-neighbour-2-name-neighbour-2-phone-10-digits-max-and-a-submit-button",
+      "featureTitle": "Create a patient registration form accessible from the login page that includes fields for: name, mobile number (10 digits max), email (must contain @gmail.com), profession, medical insurance (yes/no dropdown), blood group (dropdown with options A+, A-, B+, B-, AB+, AB-, O+, O-), medical condition and allergies (if any), address, emergency contact name, neighbour 1 name, neighbour 1 phone (10 digits max), neighbour 2 name, neighbour 2 phone (10 digits max), and a submit button",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/PatientRegistration.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-form-validation-for-the-registration-form-mobile-number-must-be-exactly-10-digits-email-must-contain-gmail-com-and-reject-submissions-without-it-neighbour-phone-numbers-must-be-exactly-10-digits",
+      "featureTitle": "Implement form validation for the registration form: mobile number must be exactly 10 digits, email must contain @gmail.com and reject submissions without it, neighbour phone numbers must be exactly 10 digits",
+      "files": [
+        "frontend/src/pages/PatientRegistration.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-generate-a-unique-health-card-id-upon-successful-registration-submission-and-display-a-success-message-your-health-card-submitted-successfully-along-with-the-generated-health-card-id",
+      "featureTitle": "Generate a unique health card ID upon successful registration submission and display a success message 'Your health card submitted successfully' along with the generated health card ID",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/PatientRegistration.tsx",
+        "frontend/src/pages/RegistrationSuccess.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-dashboard-with-four-horizontal-boxes-hospital-tracker-with-description-find-nearest-hospitals-emergency-rooms-and-medical-facilities-in-real-time-health-tips-with-description-daily-health-tips-wellness-advice-and-preventive-care-recommendations-reminder-for-setting-and-editing-reminders-and-your-health-card-to-view-registration-details-and-health-card",
+      "featureTitle": "Create a dashboard with four horizontal boxes: Hospital Tracker (with description 'Find nearest hospitals, emergency rooms, and medical facilities in real time'), Health Tips (with description 'Daily health tips, wellness advice, and preventive care recommendations'), Reminder (for setting and editing reminders), and Your Health Card (to view registration details and health card)",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Dashboard.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-hospital-tracker-feature-that-displays-nearest-hospitals-with-distance-phone-number-and-availability-when-clicked",
+      "featureTitle": "Implement Hospital Tracker feature that displays nearest hospitals with distance, phone number, and availability when clicked",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/HospitalTracker.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-health-tips-feature-that-provides-daily-health-tips-wellness-advice-and-preventive-care-recommendations",
+      "featureTitle": "Implement Health Tips feature that provides daily health tips, wellness advice, and preventive care recommendations",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/HealthTips.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-reminder-feature-that-allows-users-to-set-reminders-and-edit-existing-reminders",
+      "featureTitle": "Implement Reminder feature that allows users to set reminders and edit existing reminders",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Reminders.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-your-health-card-feature-that-displays-all-registration-details-and-the-generated-health-card-id-when-clicked",
+      "featureTitle": "Implement Your Health Card feature that displays all registration details and the generated health card ID when clicked",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/YourHealthCard.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-emergency-button-functionality-that-sends-alerts-to-hospitals-and-both-neighbour-contacts-with-the-patient-s-real-time-location-when-clicked",
+      "featureTitle": "Implement emergency button functionality that sends alerts to hospitals and both neighbour contacts with the patient's real-time location when clicked",
+      "files": [
+        "frontend/src/components/EmergencyButton.tsx",
+        "frontend/src/pages/Dashboard.tsx",
+        "frontend/src/pages/Login.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-admin-dashboard-that-displays-real-time-activities-from-all-other-pages-provides-full-access-control-and-shows-all-patient-data-with-management-capabilities",
+      "featureTitle": "Create an admin dashboard that displays real-time activities from all other pages, provides full access control, and shows all patient data with management capabilities",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/AccessDeniedScreen.tsx",
+        "frontend/src/pages/AdminDashboard.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

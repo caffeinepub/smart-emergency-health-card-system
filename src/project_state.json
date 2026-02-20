@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Smart Emergency Health Card System - A modern healthcare website with emergency response features, patient registration, health card management, hospital tracking, health tips, reminders, and admin dashboard",
+  "architectural_notes": [
+    "Modern minimalist medical-tech UI with white background, soft rounded cards, light shadows",
+    "Flat 2D vector illustrations with medical blue and teal color palette",
+    "Poppins/Inter-style sans-serif fonts with high spacing and clean layout",
+    "Real-time location tracking for emergency alerts",
+    "Form validation: 10-digit phone numbers, @gmail.com email requirement",
+    "Health card ID auto-generation on successful registration",
+    "Geolocation API for hospital tracking and emergency services",
+    "Real-time admin dashboard monitoring system"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- 2D vector illustration of a smiling female doctor with purple hair, lab coat, and stethoscope with floating medical icons around her, friendly and professional style (doctor-hero.dim_800x600.png)\n- Illustration of doctors helping a patient using a tablet, 2D flat vector style with medical blue and teal colors (doctors-helping.dim_600x400.png)\n- Circular icon for Instant Medical Access feature, medical blue color with relevant symbol (icon-medical-access.dim_128x128.png)\n- Circular icon for Emergency Alert System feature, red/orange color with alert symbol (icon-emergency-alert.dim_128x128.png)\n- Circular icon for Secure Digital Health Card feature, teal color with card symbol (icon-health-card.dim_128x128.png)\n- Circular icon for Fast Emergency Response, bright color with speed/response symbol (icon-fast-response.dim_128x128.png)\n- Circular icon for Accurate Medical Data, blue color with data/chart symbol (icon-accurate-data.dim_128x128.png)\n- Circular icon for Safe Collection, green color with shield/safety symbol (icon-safe-collection.dim_128x128.png)\n- Circular icon for Helps Save Lives, red color with heart/life symbol (icon-save-lives.dim_128x128.png)\n- Phone icon for footer banner, white or light color on blue background (icon-phone.dim_64x64.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-landing-page-hero-section-with-left-aligned-heading-smart-emergency-health-card-system-subheading-your-health-is-one-click-away-from-help-description-text-about-instant-medical-access-and-right-aligned-2d-vector-illustration-of-a-smiling-female-doctor-with-purple-hair-lab-coat-and-stethoscope-with-floating-medical-icons",
+      "title": "Create a landing page hero section with left-aligned heading 'Smart Emergency Health Card System', subheading 'Your health is one click away from help.', description text about instant medical access, and right-aligned 2D vector illustration of a smiling female doctor with purple hair, lab coat, and stethoscope with floating medical icons",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-top-navigation-bar-with-logo-on-left-and-menu-items-popins-docs-login-patient-plans-and-a-cta-button",
+      "title": "Create top navigation bar with logo on left and menu items: Popins, Docs, Login, Patient, Plans, and a CTA button",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-what-we-do-section-with-three-rounded-white-cards-containing-circular-icons-and-text-for-instant-medical-access-emergency-alert-system-and-secure-digital-health-card",
+      "title": "Create 'What We Do' section with three rounded white cards containing circular icons and text for: Instant Medical Access, Emergency Alert System, and Secure Digital Health Card",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-why-use-smart-emergency-health-card-system-section-with-two-column-layout-left-side-showing-bullet-list-with-icons-quick-access-to-medical-history-saves-time-in-emergencies-hospital-ambulance-friendly-secure-and-private-no-paperwork-works-anytime-anywhere-right-side-showing-illustration-of-doctors-helping-a-patient-using-a-tablet",
+      "title": "Create 'Why Use Smart Emergency Health Card System' section with two-column layout: left side showing bullet list with icons (Quick access to medical history, Saves time in emergencies, Hospital & ambulance friendly, Secure and private, No paperwork, Works anytime anywhere), right side showing illustration of doctors helping a patient using a tablet",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-why-choose-us-section-with-a-row-of-colorful-circular-icons-with-labels-fast-emergency-response-accurate-medical-data-safe-collection-and-helps-save-lives",
+      "title": "Create 'Why Choose Us' section with a row of colorful circular icons with labels: Fast Emergency Response, Accurate Medical Data, Safe Collection, and Helps Save Lives",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-sticky-footer-banner-with-blue-rounded-background-displaying-text-need-emergency-help-we-are-here-for-you-and-a-phone-icon-on-the-right",
+      "title": "Create sticky footer banner with blue rounded background displaying text 'Need Emergency Help? We are here for you!' and a phone icon on the right",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-clean-minimalist-medical-tech-interface-styling-with-white-background-soft-rounded-cards-light-shadows-medical-blue-and-teal-color-palette-poppins-inter-style-sans-serif-fonts-high-spacing-and-rounded-corners-throughout-the-application",
+      "title": "Implement clean minimalist medical-tech interface styling with white background, soft rounded cards, light shadows, medical blue and teal color palette, Poppins/Inter style sans-serif fonts, high spacing, and rounded corners throughout the application",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-animations-and-interactive-interfaces-to-the-home-page-to-enhance-user-engagement",
+      "title": "Add animations and interactive interfaces to the home page to enhance user engagement",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-login-page-with-a-red-emergency-button-positioned-at-the-top-right-corner-and-a-doctor-login-button-positioned-below-the-emergency-button",
+      "title": "Create a login page with a red emergency button positioned at the top right corner, and a doctor login button positioned below the emergency button",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-patient-registration-form-accessible-from-the-login-page-that-includes-fields-for-name-mobile-number-10-digits-max-email-must-contain-gmail-com-profession-medical-insurance-yes-no-dropdown-blood-group-dropdown-with-options-a-a-b-b-ab-ab-o-o-medical-condition-and-allergies-if-any-address-emergency-contact-name-neighbour-1-name-neighbour-1-phone-10-digits-max-neighbour-2-name-neighbour-2-phone-10-digits-max-and-a-submit-button",
+      "title": "Create a patient registration form accessible from the login page that includes fields for: name, mobile number (10 digits max), email (must contain @gmail.com), profession, medical insurance (yes/no dropdown), blood group (dropdown with options A+, A-, B+, B-, AB+, AB-, O+, O-), medical condition and allergies (if any), address, emergency contact name, neighbour 1 name, neighbour 1 phone (10 digits max), neighbour 2 name, neighbour 2 phone (10 digits max), and a submit button",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-form-validation-for-the-registration-form-mobile-number-must-be-exactly-10-digits-email-must-contain-gmail-com-and-reject-submissions-without-it-neighbour-phone-numbers-must-be-exactly-10-digits",
+      "title": "Implement form validation for the registration form: mobile number must be exactly 10 digits, email must contain @gmail.com and reject submissions without it, neighbour phone numbers must be exactly 10 digits",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-a-unique-health-card-id-upon-successful-registration-submission-and-display-a-success-message-your-health-card-submitted-successfully-along-with-the-generated-health-card-id",
+      "title": "Generate a unique health card ID upon successful registration submission and display a success message 'Your health card submitted successfully' along with the generated health card ID",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-dashboard-with-four-horizontal-boxes-hospital-tracker-with-description-find-nearest-hospitals-emergency-rooms-and-medical-facilities-in-real-time-health-tips-with-description-daily-health-tips-wellness-advice-and-preventive-care-recommendations-reminder-for-setting-and-editing-reminders-and-your-health-card-to-view-registration-details-and-health-card",
+      "title": "Create a dashboard with four horizontal boxes: Hospital Tracker (with description 'Find nearest hospitals, emergency rooms, and medical facilities in real time'), Health Tips (with description 'Daily health tips, wellness advice, and preventive care recommendations'), Reminder (for setting and editing reminders), and Your Health Card (to view registration details and health card)",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-hospital-tracker-feature-that-displays-nearest-hospitals-with-distance-phone-number-and-availability-when-clicked",
+      "title": "Implement Hospital Tracker feature that displays nearest hospitals with distance, phone number, and availability when clicked",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-health-tips-feature-that-provides-daily-health-tips-wellness-advice-and-preventive-care-recommendations",
+      "title": "Implement Health Tips feature that provides daily health tips, wellness advice, and preventive care recommendations",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-reminder-feature-that-allows-users-to-set-reminders-and-edit-existing-reminders",
+      "title": "Implement Reminder feature that allows users to set reminders and edit existing reminders",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-your-health-card-feature-that-displays-all-registration-details-and-the-generated-health-card-id-when-clicked",
+      "title": "Implement Your Health Card feature that displays all registration details and the generated health card ID when clicked",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-emergency-button-functionality-that-sends-alerts-to-hospitals-and-both-neighbour-contacts-with-the-patient-s-real-time-location-when-clicked",
+      "title": "Implement emergency button functionality that sends alerts to hospitals and both neighbour contacts with the patient's real-time location when clicked",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-admin-dashboard-that-displays-real-time-activities-from-all-other-pages-provides-full-access-control-and-shows-all-patient-data-with-management-capabilities",
+      "title": "Create an admin dashboard that displays real-time activities from all other pages, provides full access control, and shows all patient data with management capabilities",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Landing page with hero section, what we do cards, why use section, why choose us icons, and footer banner",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Emergency button (red, top right) that sends alerts to hospitals and neighbors with real-time location",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Patient registration form with validation (10-digit phone, @gmail.com email) and health card ID generation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Login page with doctor login and registration access",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Hospital Tracker feature to find nearest hospitals with distance, phone, and availability",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Health Tips section with daily wellness advice and preventive care recommendations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Reminder system with create and edit functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Your Health Card view displaying registration details and generated health card",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Admin dashboard with real-time activity monitoring and access control",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Animations and interactive interfaces on home page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Real database integration to store patient data",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-23",
+      "summary": "Store patient registration data in the backend database including all form fields: name, mobile, email, profession, medical insurance status, blood group, medical conditions/allergies, address, emergency contact name, and two neighbour contacts with names and phones",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Smart Emergency Health Card System",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,107 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-20T12:18:46.236Z",
+  "summary": "The diff shows a comprehensive implementation of the Smart Emergency Health Card System with most frontend and backend features in place. However, several specific requirements from the BuildRequest are missing or incomplete, particularly around navigation menu items, content text, and certain feature implementations.",
+  "missing_requirements": [
+    {
+      "id": "REQ-2",
+      "requirement": "Create top navigation bar with menu items: Popins, Docs, Login, Patient, Plans, and a CTA button",
+      "reason": "Navigation component only includes Home, Login, Dashboard, and Admin menu items. Missing required items: Popins, Docs, Patient, and Plans",
+      "evidence": [
+        "frontend/src/components/Navigation.tsx"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "requirement": "Create a login page with a doctor login button positioned below the emergency button",
+      "reason": "Login page has Patient Login and New Patient Registration cards, but no doctor login button as specified",
+      "evidence": [
+        "frontend/src/pages/Login.tsx"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "requirement": "Emergency button sends alerts to hospitals and both neighbour contacts with real-time location",
+      "reason": "EmergencyButton component sends alerts but uses simulated location instead of capturing user's current location as acceptance criteria specifies",
+      "evidence": [
+        "frontend/src/components/EmergencyButton.tsx"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "requirement": "Admin dashboard displays real-time activities and data updates in real-time without requiring page refresh",
+      "reason": "AdminDashboard shows patient data and emergency alert logs but no evidence of real-time activity feed or live updates without page refresh",
+      "evidence": [
+        "frontend/src/pages/AdminDashboard.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Theme provider and dark mode support",
+      "reason": "BuildRequest does not mention dark mode or theme switching. App.tsx includes ThemeProvider with dark theme support, and index.css defines extensive dark mode color variables",
+      "evidence": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css"
+      ]
+    },
+    {
+      "description": "User profile system with name storage",
+      "reason": "BuildRequest does not specify a separate user profile system. Dashboard shows profile setup dialog and stores user name separately from patient registration",
+      "evidence": [
+        "frontend/src/pages/Dashboard.tsx",
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Access control and authorization system with roles",
+      "reason": "BuildRequest mentions admin dashboard with access control but does not specify a detailed role-based authorization system with guest/user/admin roles and permission checking throughout the application",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    },
+    {
+      "description": "Mobile responsive menu with hamburger icon",
+      "reason": "BuildRequest does not specify mobile menu requirements. Navigation includes mobile menu toggle with hamburger/X icons",
+      "evidence": [
+        "frontend/src/components/Navigation.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.85,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/AccessDeniedScreen.tsx",
+    "frontend/src/components/EmergencyButton.tsx",
+    "frontend/src/components/Navigation.tsx",
+    "frontend/src/components/StickyFooterBanner.tsx",
+    "frontend/src/components/WhatWeDoSection.tsx",
+    "frontend/src/components/WhyChooseUsSection.tsx",
+    "frontend/src/components/WhyUseSection.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/AdminDashboard.tsx",
+    "frontend/src/pages/Dashboard.tsx",
+    "frontend/src/pages/HealthTips.tsx",
+    "frontend/src/pages/Home.tsx",
+    "frontend/src/pages/HospitalTracker.tsx",
+    "frontend/src/pages/Login.tsx",
+    "frontend/src/pages/PatientRegistration.tsx",
+    "frontend/src/pages/RegistrationSuccess.tsx",
+    "frontend/src/pages/Reminders.tsx",
+    "frontend/src/pages/YourHealthCard.tsx",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

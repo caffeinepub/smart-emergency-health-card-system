@@ -1,0 +1,412 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-20T12:18:46.241Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 20,
+    "implemented": 19,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Create a landing page hero section with left-aligned heading 'Smart Emergency Health Card System', subheading 'Your health is one click away from help.', description text about instant medical access, and right-aligned 2D vector illustration of a smiling female doctor with purple hair, lab coat, and stethoscope with floating medical icons",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Home.tsx"
+        ]
+      },
+      {
+        "id": "REQ-10",
+        "summary": "Create a patient registration form accessible from the login page that includes fields for: name, mobile number (10 digits max), email (must contain @gmail.com), profession, medical insurance (yes/no dropdown), blood group (dropdown with options A+, A-, B+, B-, AB+, AB-, O+, O-), medical condition and allergies (if any), address, emergency contact name, neighbour 1 name, neighbour 1 phone (10 digits max), neighbour 2 name, neighbour 2 phone (10 digits max), and a submit button",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/PatientRegistration.tsx",
+          "frontend/src/hooks/useRegisterPatient.ts",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/PatientRegistration.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Implement form validation for the registration form: mobile number must be exactly 10 digits, email must contain @gmail.com and reject submissions without it, neighbour phone numbers must be exactly 10 digits",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/PatientRegistration.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/PatientRegistration.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Store patient registration data in the backend database including all form fields: name, mobile, email, profession, medical insurance status, blood group, medical conditions/allergies, address, emergency contact name, and two neighbour contacts with names and phones",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-13",
+        "summary": "Generate a unique health card ID upon successful registration submission and display a success message 'Your health card submitted successfully' along with the generated health card ID",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/RegistrationSuccess.tsx",
+          "frontend/src/pages/PatientRegistration.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/RegistrationSuccess.tsx",
+          "frontend/src/pages/PatientRegistration.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-14",
+        "summary": "Create a dashboard with four horizontal boxes: Hospital Tracker (with description 'Find nearest hospitals, emergency rooms, and medical facilities in real time'), Health Tips (with description 'Daily health tips, wellness advice, and preventive care recommendations'), Reminder (for setting and editing reminders), and Your Health Card (to view registration details and health card)",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Dashboard.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Dashboard.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-15",
+        "summary": "Implement Hospital Tracker feature that displays nearest hospitals with distance, phone number, and availability when clicked",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/HospitalTracker.tsx",
+          "frontend/src/hooks/useGetHospitals.ts",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/HospitalTracker.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Implement Health Tips feature that provides daily health tips, wellness advice, and preventive care recommendations",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/HealthTips.tsx",
+          "frontend/src/hooks/useGetHealthTips.ts",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/HealthTips.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Implement Reminder feature that allows users to set reminders and edit existing reminders",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Reminders.tsx",
+          "frontend/src/hooks/useGetReminders.ts",
+          "frontend/src/hooks/useSetReminder.ts",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Reminders.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Implement Your Health Card feature that displays all registration details and the generated health card ID when clicked",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/YourHealthCard.tsx",
+          "frontend/src/hooks/useGetHealthCard.ts",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/YourHealthCard.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-19",
+        "summary": "Implement emergency button functionality that sends alerts to hospitals and both neighbour contacts with the patient's real-time location when clicked",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/EmergencyButton.tsx",
+          "frontend/src/hooks/useSendEmergencyAlert.ts",
+          "frontend/src/pages/Login.tsx",
+          "frontend/src/pages/Dashboard.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/EmergencyButton.tsx",
+          "frontend/src/pages/Login.tsx",
+          "frontend/src/pages/Dashboard.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Create top navigation bar with logo on left and menu items: Popins, Docs, Login, Patient, Plans, and a CTA button",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Navigation.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Navigation.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Create an admin dashboard that displays real-time activities from all other pages, provides full access control, and shows all patient data with management capabilities",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/AdminDashboard.tsx",
+          "frontend/src/hooks/useGetAllPatients.ts",
+          "frontend/src/hooks/useGetEmergencyAlertLogs.ts",
+          "frontend/src/hooks/useAssignUserRole.ts",
+          "frontend/src/components/AccessDeniedScreen.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/AdminDashboard.tsx",
+          "frontend/src/components/AccessDeniedScreen.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Create 'What We Do' section with three rounded white cards containing circular icons and text for: Instant Medical Access, Emergency Alert System, and Secure Digital Health Card",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/WhatWeDoSection.tsx",
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/WhatWeDoSection.tsx",
+          "frontend/src/pages/Home.tsx"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Create 'Why Use Smart Emergency Health Card System' section with two-column layout: left side showing bullet list with icons (Quick access to medical history, Saves time in emergencies, Hospital & ambulance friendly, Secure and private, No paperwork, Works anytime anywhere), right side showing illustration of doctors helping a patient using a tablet",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/WhyUseSection.tsx",
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/WhyUseSection.tsx",
+          "frontend/src/pages/Home.tsx"
+        ]
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Create 'Why Choose Us' section with a row of colorful circular icons with labels: Fast Emergency Response, Accurate Medical Data, Safe Collection, and Helps Save Lives",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/WhyChooseUsSection.tsx",
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/WhyChooseUsSection.tsx",
+          "frontend/src/pages/Home.tsx"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Create sticky footer banner with blue rounded background displaying text 'Need Emergency Help? We are here for you!' and a phone icon on the right",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/StickyFooterBanner.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/StickyFooterBanner.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Implement clean minimalist medical-tech interface styling with white background, soft rounded cards, light shadows, medical blue and teal color palette, Poppins/Inter style sans-serif fonts, high spacing, and rounded corners throughout the application",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Add animations and interactive interfaces to the home page to enhance user engagement",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Home.tsx",
+          "frontend/src/components/WhatWeDoSection.tsx",
+          "frontend/src/components/WhyChooseUsSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Home.tsx",
+          "frontend/src/components/WhatWeDoSection.tsx",
+          "frontend/src/components/WhyChooseUsSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Create a login page with a red emergency button positioned at the top right corner, and a doctor login button positioned below the emergency button",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Login.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Login.tsx",
+          "frontend/src/App.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/authorization/MixinAuthorization.mo",
+    "backend/authorization/access-control.mo",
+    "backend/main.mo",
+    "build-request.json",
+    "build-template/Dockerfile",
+    "build-template/LICENSE",
+    "build-template/README.md",
+    "build-template/deploy.sh",
+    "build-template/icp.yaml",
+    "build-template/package.json",
+    "build-template/pnpm-lock.yaml",
+    "build-template/pnpm-workspace.yaml",
+    "build-template/scripts/prune-unused-images.js",
+    "build-template/scripts/resize-images.js",
+    "build-template/src/backend/canister.yaml",
+    "build-template/src/backend/system-idl/aaaaa-aa.did",
+    "build-template/src/frontend/canister.yaml",
+    "build-template/src/frontend/components.json",
+    "build-template/src/frontend/env.json",
+    "build-template/src/frontend/eslint-rules/no-bigint-in-query-keys.js",
+    "build-template/src/frontend/eslint-rules/require-internet-identity-provider.js",
+    "build-template/src/frontend/eslint.config.js",
+    "build-template/src/frontend/package.json",
+    "build-template/src/frontend/postcss.config.js",
+    "build-template/src/frontend/src/components/ui/accordion.tsx",
+    "build-template/src/frontend/src/components/ui/alert-dialog.tsx",
+    "build-template/src/frontend/src/components/ui/alert.tsx",
+    "build-template/src/frontend/src/components/ui/aspect-ratio.tsx",
+    "build-template/src/frontend/src/components/ui/avatar.tsx",
+    "build-template/src/frontend/src/components/ui/badge.tsx",
+    "build-template/src/frontend/src/components/ui/breadcrumb.tsx",
+    "build-template/src/frontend/src/components/ui/button.tsx",
+    "build-template/src/frontend/src/components/ui/calendar.tsx",
+    "build-template/src/frontend/src/components/ui/card.tsx",
+    "build-template/src/frontend/src/components/ui/carousel.tsx",
+    "build-template/src/frontend/src/components/ui/chart.tsx",
+    "build-template/src/frontend/src/components/ui/checkbox.tsx",
+    "build-template/src/frontend/src/components/ui/collapsible.tsx",
+    "build-template/src/frontend/src/components/ui/command.tsx",
+    "build-template/src/frontend/src/components/ui/context-menu.tsx",
+    "build-template/src/frontend/src/components/ui/dialog.tsx",
+    "build-template/src/frontend/src/components/ui/drawer.tsx",
+    "build-template/src/frontend/src/components/ui/dropdown-menu.tsx",
+    "build-template/src/frontend/src/components/ui/form.tsx",
+    "build-template/src/frontend/src/components/ui/hover-card.tsx",
+    "build-template/src/frontend/src/components/ui/input-otp.tsx",
+    "build-template/src/frontend/src/components/ui/input.tsx",
+    "build-template/src/frontend/src/components/ui/label.tsx",
+    "build-template/src/frontend/src/components/ui/menubar.tsx",
+    "build-template/src/frontend/src/components/ui/navigation-menu.tsx",
+    "build-template/src/frontend/src/components/ui/pagination.tsx",
+    "build-template/src/frontend/src/components/ui/popover.tsx",
+    "build-template/src/frontend/src/components/ui/progress.tsx",
+    "build-template/src/frontend/src/components/ui/radio-group.tsx",
+    "build-template/src/frontend/src/components/ui/resizable.tsx",
+    "build-template/src/frontend/src/components/ui/scroll-area.tsx",
+    "build-template/src/frontend/src/components/ui/select.tsx",
+    "build-template/src/frontend/src/components/ui/separator.tsx",
+    "build-template/src/frontend/src/components/ui/sheet.tsx",
+    "build-template/src/frontend/src/components/ui/sidebar.tsx",
+    "build-template/src/frontend/src/components/ui/skeleton.tsx",
+    "build-template/src/frontend/src/components/ui/slider.tsx",
+    "build-template/src/frontend/src/components/ui/sonner.tsx",
+    "build-template/src/frontend/src/components/ui/switch.tsx",
+    "build-template/src/frontend/src/components/ui/table.tsx",
+    "build-template/src/frontend/src/components/ui/tabs.tsx",
+    "build-template/src/frontend/src/components/ui/textarea.tsx",
+    "build-template/src/frontend/src/components/ui/toggle-group.tsx",
+    "build-template/src/frontend/src/components/ui/toggle.tsx",
+    "build-template/src/frontend/src/components/ui/tooltip.tsx",
+    "build-template/src/frontend/src/hooks/use-mobile.tsx",
+    "build-template/src/frontend/src/lib/utils.ts",
+    "build-template/src/frontend/tsconfig.json",
+    "build-template/src/frontend/vite.config.js",
+    "build-template/tsconfig.json",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/public/assets/generated/doctor-hero.dim_800x600.png",
+    "frontend/public/assets/generated/doctors-helping.dim_600x400.png",
+    "frontend/public/assets/generated/icon-accurate-data.dim_128x128.png",
+    "frontend/public/assets/generated/icon-emergency-alert.dim_128x128.png",
+    "frontend/public/assets/generated/icon-fast-response.dim_128x128.png",
+    "frontend/public/assets/generated/icon-health-card.dim_128x128.png",
+    "frontend/public/assets/generated/icon-medical-access.dim_128x128.png",
+    "frontend/public/assets/generated/icon-phone.dim_64x64.png",
+    "frontend/public/assets/generated/icon-safe-collection.dim_128x128.png",
+    "frontend/public/assets/generated/icon-save-lives.dim_128x128.png",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/AccessDeniedScreen.tsx",
+    "frontend/src/components/EmergencyButton.tsx",
+    "frontend/src/components/Navigation.tsx",
+    "frontend/src/components/StickyFooterBanner.tsx",
+    "frontend/src/components/WhatWeDoSection.tsx",
+    "frontend/src/components/WhyChooseUsSection.tsx",
+    "frontend/src/components/WhyUseSection.tsx",
+    "frontend/src/config.ts",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/AdminDashboard.tsx",
+    "frontend/src/pages/Dashboard.tsx",
+    "frontend/src/pages/HealthTips.tsx",
+    "frontend/src/pages/Home.tsx",
+    "frontend/src/pages/HospitalTracker.tsx",
+    "frontend/src/pages/Login.tsx",
+    "frontend/src/pages/PatientRegistration.tsx",
+    "frontend/src/pages/RegistrationSuccess.tsx",
+    "frontend/src/pages/Reminders.tsx",
+    "frontend/src/pages/YourHealthCard.tsx",
+    "frontend/src/ui-summary.json",
+    "frontend/src/utils/StorageClient.ts",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}
